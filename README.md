@@ -10,6 +10,14 @@ Models*, Ch. 1–9). Each chapter ships in four layers:
 | Concept & Proof Companion | `chXX/companion/` | `*_gapfill.pdf` is the one to work through — it replaces note-taking in this course; `*_full.pdf` is the completed reference |
 | Homework | `chXX/homework/` | `hwN.pdf` (Parts A–D) plus the `HWN.ipynb` starter for the simulation part. Not collected or graded — Part A solutions are posted about 10 days after release; some Part A problems may reappear on exams |
 
+The **programming assignment** (10 % of the grade) is in `pa/`: the statement `pa.pdf`, the two forms
+`pa_commit_sheet.pdf` (Part 1) and `pa_answer_sheet.pdf` (Parts 2–5), and your workspace `PA.ipynb`, which contains
+a complete simulator. The dates are in the statement.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/youngmko/imen266-2026/blob/main/pa/PA.ipynb)
+opens `PA.ipynb` in Colab. The link always opens the original: start with *File → Save a copy in Drive* and work in
+your own copy, otherwise nothing you type is kept (statement, "The notebook on Colab").
+
 ## Quick start
 
 - **Zero installation.** Every notebook runs on Google Colab as-is; the course
@@ -30,6 +38,7 @@ ch07/       Renewal theory         (released)
 ch08/       Queueing theory: Markovian queues, finite capacity, M/G/1, time reversibility, Jackson networks  (released)
 ch09/       Reliability theory: structure functions, minimal path and cut sets, reliability and its bounds,
             system lifetime and failure rates, expected system lifetime  (released)
+pa/         Programming assignment: statement, two forms (commit sheet, answer sheet), workspace notebook  (released)
 imen266/    course Python package  (auto-installed by the notebooks)
 docs/       AI usage guide
 ```
